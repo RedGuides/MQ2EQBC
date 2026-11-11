@@ -10,33 +10,33 @@ Members of this datatype relate to MQ2EQBC settings and generic information and 
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='bool', name='Connected') }}
+/// member | bool Connected
+Client connection status
+///
 
-:   Client connection status
+/// member | string Server
+Returns hostname/ip of the connected server
+///
 
-### {{ renderMember(type='string', name='Server') }}
+/// member | string Port
+Returns port of the connected server
+///
 
-:   Returns hostname/ip of the connected server
+/// member | string ToonName
+Character name as seen by EQBC (may reflect YouPlayer)
+///
 
-### {{ renderMember(type='string', name='Port') }}
+/// member | bool Setting[option]
+On/Off status of specified option (/bccmd set for list)
+///
 
-:   Returns port of the connected server
+/// member | string Names
+List of connected characters
+///
 
-### {{ renderMember(type='string', name='ToonName') }}
-
-:   Character name as seen by EQBC (may reflect YouPlayer)
-
-### {{ renderMember(type='bool', name='Setting', params='option') }}
-
-:   On/Off status of specified option (/bccmd set for list)
-
-### {{ renderMember(type='string', name='Names') }}
-
-:   List of connected characters
-
-### {{ renderMember(type='bool', name='GotNames') }}
-
-:   Indicates whether your client has received the name list from the server
+/// member | bool GotNames
+Indicates whether your client has received the name list from the server
+///
 
 <!--dt-members-end-->
 

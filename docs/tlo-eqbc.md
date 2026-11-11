@@ -10,9 +10,9 @@ Used to return information about MQ2EQBC settings and general plugin information
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='EQBC', name='EQBC') }}
-
-:   returns "EQBC"
+/// member | EQBC EQBC
+returns "EQBC"
+///
 
 <!--tlo-forms-end-->
 
